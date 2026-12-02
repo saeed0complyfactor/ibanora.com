@@ -125,6 +125,7 @@ button { font: inherit; color: inherit; }
 .dd--mega { inset-inline: auto; left: 50%; translate: -50% 0; top: calc(100% - 4px); width: min(960px, calc(100vw - 2 * var(--gutter))); }
 .dd__panel { display: flex; gap: 8px; padding: 10px; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 30px 60px -20px rgba(13,31,23,.22), 0 8px 18px -10px rgba(13,31,23,.12); }
 .dd:not(.dd--mega) .dd__panel { width: 330px; }
+.dd.dd--wide .dd__panel { width: 640px; display: grid; grid-template-columns: 1fr 1fr; }
 .dd--mega .dd__panel { display: grid; grid-template-columns: 1fr 1fr 1.1fr; }
 .dd__col { padding: 10px; border-radius: 12px; }
 .dd__col--feature { background: var(--panel); }

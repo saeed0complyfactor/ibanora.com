@@ -34,7 +34,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=57781a51">
+  <link rel="stylesheet" href="/styles.css?v=d79865a0">
   <script type="module" src="/js/main.js?v=fc20e8d4"></script>
   <script type="module" src="/site-config.js"></script>
   <script src="/js/analytics.js?v=7504e329" defer></script>
@@ -53,7 +53,7 @@
         </li>
         <li class="nav__item" data-dd>
           <button class="nav__trigger" type="button" aria-expanded="false" aria-controls="dd-solutions">解决方案<svg class="ico nav__chev" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
-          <div class="dd " id="dd-solutions"><div class="dd__panel"><div class="dd__col "><p class="dd__h">适用对象</p><ul><li><a class="dd__link" href="/zh-hans/accounts/personal/"><span class="dd__ico"><svg class="ico" aria-hidden="true"><use href="#i-user"/></svg></span><span><b>个人</b><small>以多种货币消费、储蓄和汇款</small></span></a></li><li><a class="dd__link" href="/zh-hans/accounts/business/"><span class="dd__ico"><svg class="ico" aria-hidden="true"><use href="#i-briefcase"/></svg></span><span><b>企业</b><small>在全球范围收款、付款和持有资金</small></span></a></li></ul></div></div></div>
+          <div class="dd dd--wide" id="dd-solutions"><div class="dd__panel"><div class="dd__col "><p class="dd__h">适用对象</p><ul><li><a class="dd__link" href="/zh-hans/accounts/personal/"><span class="dd__ico"><svg class="ico" aria-hidden="true"><use href="#i-user"/></svg></span><span><b>个人</b><small>以多种货币消费、储蓄和汇款</small></span></a></li><li><a class="dd__link" href="/zh-hans/accounts/business/"><span class="dd__ico"><svg class="ico" aria-hidden="true"><use href="#i-briefcase"/></svg></span><span><b>企业</b><small>在全球范围收款、付款和持有资金</small></span></a></li></ul></div><div class="dd__col "><p class="dd__h">面向机构</p><ul><li><a class="dd__link" href="/zh-hans/msb-accounts/"><span class="dd__ico"><svg class="ico" aria-hidden="true"><use href="#i-landmark"/></svg></span><span><b>MSB 账户</b><small>面向受监管机构的综合账户和运营账户</small></span></a></li><li><a class="dd__link" href="/zh-hans/co-branded-cards/"><span class="dd__ico"><svg class="ico" aria-hidden="true"><use href="#i-credit-card"/></svg></span><span><b>联名卡</b><small>为您的客户提供中性品牌卡片</small></span></a></li><li><a class="dd__link" href="/zh-hans/otc-desk/"><span class="dd__ico"><svg class="ico" aria-hidden="true"><use href="#i-repeat"/></svg></span><span><b>OTC 交易台</b><small>为您的财资进行较大金额的稳定币兑换</small></span></a></li><li><a class="dd__link" href="/zh-hans/banking-as-a-service/"><span class="dd__ico"><svg class="ico" aria-hidden="true"><use href="#i-plug"/></svg></span><span><b>银行即服务</b><small>在您的产品中提供支付账户和付款功能</small></span></a></li><li><a class="dd__link" href="/zh-hans/card-issuing/"><span class="dd__ico"><svg class="ico" aria-hidden="true"><use href="#i-wallet-cards"/></svg></span><span><b>发卡</b><small>以服务形式提供完整卡项目</small></span></a></li></ul></div></div></div>
         </li>
         <li class="nav__item" data-dd>
           <button class="nav__trigger" type="button" aria-expanded="false" aria-controls="dd-company">公司<svg class="ico nav__chev" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
@@ -83,7 +83,7 @@
         <ol class="contact__next">
           <li><span class="contact__n">01</span><div><h3>我们会阅读每一条咨询</h3><p>Ibanora 团队成员会阅读您发送的内容，并安排合适的人员为您提供帮助。</p></div></li>
           <li><span class="contact__n">02</span><div><h3>我们会通过电子邮件回复</h3><p>我们会回复到您提供的邮箱，附上解答或几个后续问题。</p></div></li>
-          <li><span class="contact__n">03</span><div><h3>我们会了解您的情况</h3><p>由于服务由我们的合作伙伴 Mosta 提供，我们能提供的服务取决于您所在的国家/地区和验证结果。</p></div></li>
+          <li><span class="contact__n">03</span><div><h3>我们会了解您的情况</h3><p>由于服务通过与我们合作的受监管金融机构提供，我们能提供的服务取决于您所在的国家/地区和验证结果。</p></div></li>
         </ol>
         <div class="contact__note"><svg class="ico" aria-hidden="true"><use href="#i-user"/></svg><p>已有账户？<a href="/zh-hans/launching-soon/">登录</a>查看您的余额和付款。</p></div>
       </div>
@@ -105,7 +105,7 @@
       <div class="iform__f"><label for="inq-company">公司</label><input id="inq-company" name="company" autocomplete="organization"></div>
       <div class="iform__f"><label for="inq-country">国家/地区 <span class="req" aria-hidden="true">*</span></label><input id="inq-country" name="country" autocomplete="country-name" required></div>
     </div>
-    <div class="iform__f"><label for="inq-need">产品 <span class="req" aria-hidden="true">*</span></label><select id="inq-need" name="interest" required><option value="">您对哪些服务感兴趣？</option><option value="Personal account">个人账户</option><option value="Business account">企业账户</option><option value="Cross-border payments">跨境支付</option><option value="Stablecoin or crypto wallets">稳定币或加密钱包</option><option value="On-ramp or off-ramp">入金或出金</option><option value="Partnership">合作</option><option value="Other">其他</option></select></div>
+    <div class="iform__f"><label for="inq-need">产品 <span class="req" aria-hidden="true">*</span></label><select id="inq-need" name="interest" required><option value="">您对哪些服务感兴趣？</option><option value="Personal account">个人账户</option><option value="Business account">企业账户</option><option value="Cross-border payments">跨境支付</option><option value="Stablecoin or crypto wallets">稳定币或加密钱包</option><option value="On-ramp or off-ramp">入金或出金</option><option value="Accounts for MSBs and institutions">面向 MSB 和机构的账户</option><option value="Co-branded cards or card issuing">联名卡还是发卡</option><option value="OTC desk">OTC 交易台</option><option value="Banking as a service">银行即服务</option><option value="Partnership">合作</option><option value="Other">其他</option></select></div>
     <div class="iform__f"><label for="inq-msg">留言</label><textarea id="inq-msg" name="message" rows="4"></textarea></div>
     <button class="btn btn--lg" type="submit">发送咨询</button>
     <p class="iform__msg" id="inq-status" data-msg role="status" aria-live="polite"></p>
@@ -120,10 +120,11 @@
         <nav class="footer__cols" aria-label="页脚">
           <div><h3>产品</h3><ul><li><a href="/zh-hans/accounts/personal/">个人账户</a></li><li><a href="/zh-hans/accounts/business/">企业账户</a></li><li><a href="/zh-hans/accounts/eur/">欧元账户</a></li><li><a href="/zh-hans/accounts/usd/">USD 账户</a></li><li><a href="/zh-hans/accounts/gbp/">GBP 账户</a></li><li><a href="/zh-hans/payments/">跨境支付</a></li><li><a href="/zh-hans/ramps/">入金和出金</a></li><li><a href="/zh-hans/wallets/">稳定币钱包</a></li><li><a href="/zh-hans/wallets/#crypto">加密钱包</a></li></ul></div>
           <div><h3>解决方案</h3><ul><li><a href="/zh-hans/accounts/personal/">个人</a></li><li><a href="/zh-hans/accounts/business/">企业</a></li></ul></div>
+          <div><h3>面向机构</h3><ul><li><a href="/zh-hans/msb-accounts/">MSB 账户</a></li><li><a href="/zh-hans/co-branded-cards/">联名卡</a></li><li><a href="/zh-hans/otc-desk/">OTC 交易台</a></li><li><a href="/zh-hans/banking-as-a-service/">银行即服务</a></li><li><a href="/zh-hans/card-issuing/">发卡</a></li></ul></div>
           <div><h3>公司</h3><ul><li><a href="/zh-hans/blog/">博客</a></li><li><a href="/zh-hans/contact/">联系</a></li><li><a href="/zh-hans/disclaimer/">免责声明</a></li><li><a href="/zh-hans/privacy/">隐私</a></li><li><a href="/zh-hans/launching-soon/">登录</a></li><li><a href="/zh-hans/launching-soon/">注册</a></li><li><a href="https://www.linkedin.com/company/ibanora/">LinkedIn</a></li></ul></div>
         </nav>
       </div>
-      <p class="footer__legal" data-disclaimer data-note>Ibanora 是一个科技品牌，在任何司法管辖区均不受监管。Ibanora 不是银行。账户和支付服务由我们的合作伙伴 Mosta Payments Ltd.（加拿大）（mosta.io）提供，该公司是在 FINTRAC 注册的货币服务企业（编号 N300001741），也是根据 Retail Payment Activities Act（加拿大《零售支付活动法》）在 Bank of Canada 注册的支付服务提供商（实体编号 RPS0016067）。注册并不代表 FINTRAC、Bank of Canada 或加拿大政府的认可。稳定币等数字资产存在风险，包括价值损失，且不属于存款。<a href="/zh-hans/disclaimer/">阅读完整免责声明</a>。 本页为译文。如与英文版本有出入，以英文版本为准。</p>
+      <p class="footer__legal" data-disclaimer data-note>Ibanora 是一个科技品牌，在任何司法管辖区均不受监管。Ibanora 不是银行。账户和支付服务通过与我们合作的受监管金融机构提供，并受其条款、资格审核以及在您所在国家/地区的可用性约束。稳定币等数字资产存在风险，包括价值损失，且不属于存款。<a href="/zh-hans/disclaimer/">阅读完整免责声明</a>。 本页为译文。如与英文版本有出入，以英文版本为准。</p>
       <button class="footer__cookies" type="button" data-consent-open hidden>Cookie 设置</button>
     </div>
   </footer>

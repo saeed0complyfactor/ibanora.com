@@ -1,6 +1,6 @@
 # Ibanora
 
-> Multi-currency accounts in EUR, USD and GBP, cross-border payments, stablecoin and crypto wallets, and on-ramp and off-ramp, with payments routed through stablecoins. Ibanora is a technology brand, not a bank; services are provided through partner Mosta Payments Ltd.
+> Multi-currency accounts in EUR, USD and GBP, cross-border payments, stablecoin and crypto wallets, and on-ramp and off-ramp, with payments routed through stablecoins, plus accounts, cards, OTC and banking-as-a-service for businesses and regulated payment firms. Ibanora is a technology brand, not a bank; services are provided through the regulated financial institutions it works with.
 
 ## Pages
 
@@ -10,6 +10,7 @@
 - [GBP account: hold, send and receive pounds | Ibanora](https://ibanora.com/accounts/gbp/): Hold, convert, send and receive pounds sterling with an Ibanora GBP account, next to your EUR and USD balances. Sign up online or talk to our team first.
 - [Personal multi-currency account for EUR, USD, GBP | Ibanora](https://ibanora.com/accounts/personal/): Open a personal multi-currency account to hold, convert and send EUR, USD, GBP and more, with transfers routed through stablecoins. Sign up online today.
 - [USD account: hold, send and receive US dollars | Ibanora](https://ibanora.com/accounts/usd/): Looking for a USD bank account? An Ibanora US dollar account lets you hold, convert, send and receive USD next to EUR and GBP. Sign up online or talk to us.
+- [Banking as a Service (BaaS) for Payment Accounts | Ibanora](https://ibanora.com/banking-as-a-service/): Banking as a service for platforms, marketplaces and MSBs. Give your customers payment accounts in EUR, USD, GBP and more, and let them pay third parties.
 - [Blog: accounts, payments and stablecoins | Ibanora](https://ibanora.com/blog/): Plain-English guides on multi-currency accounts, cross-border payments, stablecoins and wallets, with the sources behind every fact.
 - [B2B vs B2C payments, plus C2B and C2C explained | Ibanora](https://ibanora.com/blog/b2b-b2c-c2b-c2c-payments/): B2B vs B2C payments, plus C2B and C2C, explained with the rails and account details used for EUR, USD, GBP and AED, and what changes across borders.
 - [Best multi-currency accounts: how to choose one | Ibanora](https://ibanora.com/blog/best-multi-currency-accounts/): How to choose the best multi-currency account in the UK: fees, currencies, account details and how your money is held at Wise, HSBC, Nomo and more.
@@ -24,9 +25,13 @@
 - [What is an off-ramp in crypto? Meaning and steps | Ibanora](https://ibanora.com/blog/what-is-an-off-ramp/): What is an off ramp in crypto? How an offramp turns crypto or stablecoins into money in a bank account, the steps, what it costs and the rules behind it.
 - [Wise alternatives in 2026: how the options compare | Ibanora](https://ibanora.com/blog/wise-alternatives/): Looking for a Wise alternative? Compare fees, currencies, business tools and crypto access at Revolut, Payoneer, Airwallex, OFX and a bank, as of November 2026.
 - [Wise vs Revolut: fees, accounts and who suits whom | Ibanora](https://ibanora.com/blog/wise-vs-revolut/): Wise vs Revolut compared from their own pages as of November 2026: plans, currencies, exchange pricing, transfers, cards, business accounts and crypto.
+- [Card Issuing Platform: Cards as a Service | Ibanora](https://ibanora.com/card-issuing/): A card issuing platform for businesses that want their own card program. Your card design and product, run as a service through our regulated partners.
+- [White Label Debit Cards for Your Customers | Ibanora](https://ibanora.com/co-branded-cards/): Give your customers white label debit cards in a neutral design, without running a card program of your own. Cards are issued through our regulated partners.
 - [Contact Ibanora | Talk to us](https://ibanora.com/contact/): Talk to Ibanora about personal or business accounts, cross-border payments, stablecoin wallets or ramps. Send an inquiry and we reply by email.
-- [Disclaimer | Ibanora](https://ibanora.com/disclaimer/): How Ibanora is set up: a technology brand, not a bank, working with its partner Mosta Payments Ltd., a registered Canadian payment service provider.
+- [Disclaimer | Ibanora](https://ibanora.com/disclaimer/): How Ibanora is set up: a technology brand, not a bank, that works with regulated financial institutions to provide accounts and payment services.
 - [Ibanora is launching soon | Join the waiting list](https://ibanora.com/launching-soon/): Ibanora is launching soon with cards, fiat accounts and crypto wallets. Join the waiting list and we will let you know when sign-up opens.
+- [MSB Banking: Client Money and Operational Accounts | Ibanora](https://ibanora.com/msb-accounts/): MSB banking for regulated payment firms: a client money (omnibus) account kept apart from your own funds, plus an operational account. Through our partners.
+- [OTC Desk for Stablecoin Treasury Conversions | Ibanora](https://ibanora.com/otc-desk/): An OTC desk for businesses converting larger amounts between EUR, USD, GBP and stablecoins. Quote-based, handled by a person, settled to your Ibanora accounts.
 - [Cross-Border & International Business Payments | Ibanora](https://ibanora.com/payments/): Send and receive international business payments in EUR, USD, GBP and more, routed through stablecoins. See what your recipient gets before you send, then track each payment.
 - [Privacy and cookies | Ibanora](https://ibanora.com/privacy/): How the Ibanora website uses cookies and analytics, what loads only after you accept, and what happens to the details you send through the contact form.
 - [Crypto on-ramp and off-ramp for stablecoins | Ibanora](https://ibanora.com/ramps/): Buy stablecoins with EUR, USD or GBP, or turn stablecoins back into money in a bank account, with the Ibanora crypto on-ramp and off-ramp. Sign up online.
