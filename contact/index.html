@@ -34,7 +34,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=d79865a0">
+  <link rel="stylesheet" href="/styles.css?v=89a5ffaa">
   <script type="module" src="/js/main.js?v=fc20e8d4"></script>
   <script type="module" src="/site-config.js"></script>
   <script src="/js/analytics.js?v=7504e329" defer></script>
@@ -109,6 +109,38 @@
     <div class="iform__f"><label for="inq-msg">Message</label><textarea id="inq-msg" name="message" rows="4"></textarea></div>
     <button class="btn btn--lg" type="submit">Send inquiry</button>
     <p class="iform__msg" id="inq-status" data-msg role="status" aria-live="polite"></p>
+    <noscript><p class="iform__msg">This form needs JavaScript.</p></noscript>
+  </form>
+    </section>
+    <section class="section wrap contact" id="high-volume" aria-labelledby="hv-title">
+      <div class="contact__intro">
+        <p class="eyebrow">Custom and high-volume orders</p>
+        <h2 class="contact__h2" id="hv-title">Large or special orders</h2>
+        <p class="contact__lede">Moving larger amounts, paying out in bulk, or need something our standard products don't cover? Tell us about the order and the Ibanora team will look at what can be arranged.</p>
+        <div class="contact__note"><svg class="ico" aria-hidden="true"><use href="#i-briefcase"/></svg><p>What we can arrange depends on your country, your business and verification, as services are provided through the regulated financial institutions we work with.</p></div>
+      </div>
+      <form class="iform" data-inquiry data-lead="high-volume" method="post" novalidate aria-labelledby="vol-title"
+    data-msg-missing="Please add your {list}." data-msg-and="and" data-msg-email="That email address doesn't look complete. Please check it."
+    data-msg-sending="Sending…" data-msg-ok="Thank you. Your request is on its way and we'll reply by email."
+    data-msg-error="That didn't go through. Please check your connection and try again."
+    data-msg-offline="Online inquiries aren't connected yet, so this message wasn't sent. Please keep a copy and try again later.">
+    <h2 id="vol-title">Request a custom or high-volume order</h2>
+    <input type="hidden" name="subject" value="Ibanora custom or high-volume order">
+    <input type="hidden" name="from_name" value="Ibanora website">
+    <input type="checkbox" name="botcheck" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="iform__row">
+      <div class="iform__f"><label for="vol-name">Name <span class="req" aria-hidden="true">*</span></label><input id="vol-name" name="name" autocomplete="name" required></div>
+      <div class="iform__f"><label for="vol-email">Email <span class="req" aria-hidden="true">*</span></label><input id="vol-email" name="email" type="email" autocomplete="email" required></div>
+    </div>
+    <div class="iform__row">
+      <div class="iform__f"><label for="vol-company">Company <span class="req" aria-hidden="true">*</span></label><input id="vol-company" name="company" autocomplete="organization" required></div>
+      <div class="iform__f"><label for="vol-country">Country <span class="req" aria-hidden="true">*</span></label><input id="vol-country" name="country" autocomplete="country-name" required></div>
+    </div>
+    <div class="iform__f"><label for="vol-need">Product <span class="req" aria-hidden="true">*</span></label><select id="vol-need" name="interest" required><option value="">What are you interested in?</option><option value="Personal account">Personal account</option><option value="Business account">Business account</option><option value="Cross-border payments">Cross-border payments</option><option value="Stablecoin or crypto wallets">Stablecoin or crypto wallets</option><option value="On-ramp or off-ramp">On-ramp or off-ramp</option><option value="Accounts for MSBs and institutions">Accounts for MSBs and institutions</option><option value="Co-branded cards or card issuing">Co-branded cards or card issuing</option><option value="OTC desk">OTC desk</option><option value="Banking as a service">Banking as a service</option><option value="Partnership">Partnership</option><option value="Other">Other</option></select></div>
+    <div class="iform__f"><label for="vol-volume">Expected monthly volume <span class="req" aria-hidden="true">*</span></label><select id="vol-volume" name="monthly_volume" required><option value="">Choose a range</option><option value="Under $100,000">Under $100,000</option><option value="$100,000 to $1 million">$100,000 to $1 million</option><option value="$1 million to $10 million">$1 million to $10 million</option><option value="Over $10 million">Over $10 million</option></select></div>
+    <div class="iform__f"><label for="vol-msg">What do you need? <span class="req" aria-hidden="true">*</span></label><textarea id="vol-msg" name="message" rows="5" required placeholder="Currencies or assets, how often, timing and anything special about your order"></textarea></div>
+    <button class="btn btn--lg" type="submit">Send request</button>
+    <p class="iform__msg" id="vol-status" data-msg role="status" aria-live="polite"></p>
     <noscript><p class="iform__msg">This form needs JavaScript.</p></noscript>
   </form>
     </section>

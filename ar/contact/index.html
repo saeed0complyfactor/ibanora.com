@@ -35,7 +35,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=d79865a0">
+  <link rel="stylesheet" href="/styles.css?v=89a5ffaa">
   <script type="module" src="/js/main.js?v=fc20e8d4"></script>
   <script type="module" src="/site-config.js"></script>
   <script src="/js/analytics.js?v=7504e329" defer></script>
@@ -86,7 +86,7 @@
           <li><span class="contact__n">02</span><div><h3>نرد عبر البريد الإلكتروني</h3><p>يصلك الرد على العنوان الذي تزودنا به، مع إجابات أو بعض أسئلة المتابعة.</p></div></li>
           <li><span class="contact__n">03</span><div><h3>ندرس حالتك</h3><p>يعتمد ما يمكننا تقديمه على بلدك وإجراءات التحقق، إذ تُقدَّم الخدمات من خلال المؤسسات المالية الخاضعة للتنظيم التي نتعامل معها.</p></div></li>
         </ol>
-        <div class="contact__note"><svg class="ico" aria-hidden="true"><use href="#i-user"/></svg><p>Already have an account? <a href="https://app.ibanora.com/">Sign in</a> to see your balances and payments.</p></div>
+        <div class="contact__note"><svg class="ico" aria-hidden="true"><use href="#i-user"/></svg><p>لديك حساب بالفعل؟ <a href="https://app.ibanora.com/">سجّل الدخول</a> لعرض أرصدتك ومدفوعاتك.</p></div>
       </div>
       <form class="iform" data-inquiry method="post" novalidate aria-labelledby="inq-title"
     data-msg-missing="يُرجى إضافة {list}." data-msg-and="و" data-msg-email="يبدو أن عنوان البريد الإلكتروني غير مكتمل. يُرجى التحقق منه."
@@ -110,6 +110,38 @@
     <div class="iform__f"><label for="inq-msg">الرسالة</label><textarea id="inq-msg" name="message" rows="4"></textarea></div>
     <button class="btn btn--lg" type="submit">إرسال الاستفسار</button>
     <p class="iform__msg" id="inq-status" data-msg role="status" aria-live="polite"></p>
+    <noscript><p class="iform__msg">يتطلب هذا النموذج تفعيل JavaScript.</p></noscript>
+  </form>
+    </section>
+    <section class="section wrap contact" id="high-volume" aria-labelledby="hv-title">
+      <div class="contact__intro">
+        <p class="eyebrow">الطلبات المخصصة والطلبات ذات الأحجام الكبيرة</p>
+        <h2 class="contact__h2" id="hv-title">الطلبات الكبيرة أو الخاصة</h2>
+        <p class="contact__lede">هل تنقل مبالغ كبيرة، أو تُجري دفعات جماعية، أو تحتاج إلى شيء لا تغطيه منتجاتنا القياسية؟ أخبرنا عن طلبك وسيدرس فريق Ibanora ما يمكن ترتيبه.</p>
+        <div class="contact__note"><svg class="ico" aria-hidden="true"><use href="#i-briefcase"/></svg><p>يعتمد ما يمكننا ترتيبه على بلدك ونشاطك التجاري وإجراءات التحقق، إذ تُقدَّم الخدمات من خلال المؤسسات المالية الخاضعة للتنظيم التي نتعامل معها.</p></div>
+      </div>
+      <form class="iform" data-inquiry data-lead="high-volume" method="post" novalidate aria-labelledby="vol-title"
+    data-msg-missing="يُرجى إضافة {list}." data-msg-and="و" data-msg-email="يبدو أن عنوان البريد الإلكتروني غير مكتمل. يُرجى التحقق منه."
+    data-msg-sending="جارٍ الإرسال…" data-msg-ok="شكرًا لك. طلبك في طريقه إلينا وسنرد عليك عبر البريد الإلكتروني."
+    data-msg-error="لم تكتمل العملية. يُرجى التحقق من اتصالك والمحاولة مرة أخرى."
+    data-msg-offline="لم يتم ربط الاستفسارات عبر الإنترنت بعد، لذا لم تُرسَل هذه الرسالة. يُرجى الاحتفاظ بنسخة منها والمحاولة مرة أخرى لاحقًا.">
+    <h2 id="vol-title">تقديم طلب مخصص أو بحجم كبير</h2>
+    <input type="hidden" name="subject" value="Ibanora custom or high-volume order">
+    <input type="hidden" name="from_name" value="Ibanora website">
+    <input type="checkbox" name="botcheck" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="iform__row">
+      <div class="iform__f"><label for="vol-name">الاسم <span class="req" aria-hidden="true">*</span></label><input id="vol-name" name="name" autocomplete="name" required></div>
+      <div class="iform__f"><label for="vol-email">البريد الإلكتروني <span class="req" aria-hidden="true">*</span></label><input id="vol-email" name="email" type="email" autocomplete="email" required></div>
+    </div>
+    <div class="iform__row">
+      <div class="iform__f"><label for="vol-company">الشركة <span class="req" aria-hidden="true">*</span></label><input id="vol-company" name="company" autocomplete="organization" required></div>
+      <div class="iform__f"><label for="vol-country">البلد <span class="req" aria-hidden="true">*</span></label><input id="vol-country" name="country" autocomplete="country-name" required></div>
+    </div>
+    <div class="iform__f"><label for="vol-need">المنتج <span class="req" aria-hidden="true">*</span></label><select id="vol-need" name="interest" required><option value="">ما الذي يهمك؟</option><option value="Personal account">الحساب الشخصي</option><option value="Business account">حساب الأعمال</option><option value="Cross-border payments">المدفوعات عبر الحدود</option><option value="Stablecoin or crypto wallets">محافظ العملات المستقرة أو العملات المشفرة</option><option value="On-ramp or off-ramp">On-ramp أو Off-ramp</option><option value="Accounts for MSBs and institutions">حسابات لشركات MSB والمؤسسات</option><option value="Co-branded cards or card issuing">البطاقات ذات العلامة المشتركة أم إصدار البطاقات</option><option value="OTC desk">مكتب OTC</option><option value="Banking as a service">الخدمات المصرفية كخدمة</option><option value="Partnership">الشراكة</option><option value="Other">أخرى</option></select></div>
+    <div class="iform__f"><label for="vol-volume">الحجم الشهري المتوقع <span class="req" aria-hidden="true">*</span></label><select id="vol-volume" name="monthly_volume" required><option value="">اختر نطاقًا</option><option value="Under $100,000">أقل من 100,000 $</option><option value="$100,000 to $1 million">من 100,000 $ إلى 1 مليون $</option><option value="$1 million to $10 million">من 1 مليون $ إلى 10 ملايين $</option><option value="Over $10 million">أكثر من 10 ملايين $</option></select></div>
+    <div class="iform__f"><label for="vol-msg">ما الذي تحتاج إليه؟ <span class="req" aria-hidden="true">*</span></label><textarea id="vol-msg" name="message" rows="5" required placeholder="العملات أو الأصول، وعدد المرات، والتوقيت، وأي تفاصيل خاصة بطلبك"></textarea></div>
+    <button class="btn btn--lg" type="submit">إرسال الطلب</button>
+    <p class="iform__msg" id="vol-status" data-msg role="status" aria-live="polite"></p>
     <noscript><p class="iform__msg">يتطلب هذا النموذج تفعيل JavaScript.</p></noscript>
   </form>
     </section>

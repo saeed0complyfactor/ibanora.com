@@ -34,7 +34,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=d79865a0">
+  <link rel="stylesheet" href="/styles.css?v=89a5ffaa">
   <script type="module" src="/js/main.js?v=fc20e8d4"></script>
   <script type="module" src="/site-config.js"></script>
   <script src="/js/analytics.js?v=7504e329" defer></script>
@@ -85,7 +85,7 @@
           <li><span class="contact__n">02</span><div><h3>我們會以電子郵件回覆</h3><p>我們會回覆到您提供的電子郵件地址，附上解答或幾個後續問題。</p></div></li>
           <li><span class="contact__n">03</span><div><h3>我們會了解您的情況</h3><p>由於服務透過與我們合作的受監管金融機構提供，我們能提供的服務取決於您所在的國家/地區及驗證結果。</p></div></li>
         </ol>
-        <div class="contact__note"><svg class="ico" aria-hidden="true"><use href="#i-user"/></svg><p>Already have an account? <a href="https://app.ibanora.com/">Sign in</a> to see your balances and payments.</p></div>
+        <div class="contact__note"><svg class="ico" aria-hidden="true"><use href="#i-user"/></svg><p>已經有帳戶？<a href="https://app.ibanora.com/">登入</a>查看您的餘額和付款。</p></div>
       </div>
       <form class="iform" data-inquiry method="post" novalidate aria-labelledby="inq-title"
     data-msg-missing="請填寫您的{list}。" data-msg-and="和" data-msg-email="這個電子郵件地址似乎不完整，請檢查。"
@@ -109,6 +109,38 @@
     <div class="iform__f"><label for="inq-msg">訊息</label><textarea id="inq-msg" name="message" rows="4"></textarea></div>
     <button class="btn btn--lg" type="submit">送出詢問</button>
     <p class="iform__msg" id="inq-status" data-msg role="status" aria-live="polite"></p>
+    <noscript><p class="iform__msg">此表單需要啟用 JavaScript。</p></noscript>
+  </form>
+    </section>
+    <section class="section wrap contact" id="high-volume" aria-labelledby="hv-title">
+      <div class="contact__intro">
+        <p class="eyebrow">客製化及大額交易</p>
+        <h2 class="contact__h2" id="hv-title">大額或特殊交易</h2>
+        <p class="contact__lede">需要轉移較大金額、批次付款，或需要我們標準產品未涵蓋的服務？請告訴我們交易詳情，Ibanora 團隊會研究可以如何安排。</p>
+        <div class="contact__note"><svg class="ico" aria-hidden="true"><use href="#i-briefcase"/></svg><p>由於服務透過與我們合作的受監管金融機構提供，我們能做出哪些安排取決於您所在的國家/地區、您的業務及驗證結果。</p></div>
+      </div>
+      <form class="iform" data-inquiry data-lead="high-volume" method="post" novalidate aria-labelledby="vol-title"
+    data-msg-missing="請填寫您的{list}。" data-msg-and="和" data-msg-email="這個電子郵件地址似乎不完整，請檢查。"
+    data-msg-sending="傳送中…" data-msg-ok="謝謝。您的申請已送出，我們會以電子郵件回覆。"
+    data-msg-error="未能送出。請檢查網路連線後再試一次。"
+    data-msg-offline="線上詢問功能尚未啟用，因此這則訊息未能送出。請保留一份副本，稍後再試。">
+    <h2 id="vol-title">申請客製化或大額交易</h2>
+    <input type="hidden" name="subject" value="Ibanora custom or high-volume order">
+    <input type="hidden" name="from_name" value="Ibanora website">
+    <input type="checkbox" name="botcheck" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="iform__row">
+      <div class="iform__f"><label for="vol-name">姓名 <span class="req" aria-hidden="true">*</span></label><input id="vol-name" name="name" autocomplete="name" required></div>
+      <div class="iform__f"><label for="vol-email">電子郵件 <span class="req" aria-hidden="true">*</span></label><input id="vol-email" name="email" type="email" autocomplete="email" required></div>
+    </div>
+    <div class="iform__row">
+      <div class="iform__f"><label for="vol-company">公司 <span class="req" aria-hidden="true">*</span></label><input id="vol-company" name="company" autocomplete="organization" required></div>
+      <div class="iform__f"><label for="vol-country">國家/地區 <span class="req" aria-hidden="true">*</span></label><input id="vol-country" name="country" autocomplete="country-name" required></div>
+    </div>
+    <div class="iform__f"><label for="vol-need">產品 <span class="req" aria-hidden="true">*</span></label><select id="vol-need" name="interest" required><option value="">您對哪些服務有興趣？</option><option value="Personal account">個人帳戶</option><option value="Business account">企業帳戶</option><option value="Cross-border payments">跨境支付</option><option value="Stablecoin or crypto wallets">穩定幣或加密錢包</option><option value="On-ramp or off-ramp">入金或出金</option><option value="Accounts for MSBs and institutions">MSB 與機構帳戶</option><option value="Co-branded cards or card issuing">聯名卡或發卡</option><option value="OTC desk">OTC 交易台</option><option value="Banking as a service">銀行即服務</option><option value="Partnership">合作</option><option value="Other">其他</option></select></div>
+    <div class="iform__f"><label for="vol-volume">預計每月交易量 <span class="req" aria-hidden="true">*</span></label><select id="vol-volume" name="monthly_volume" required><option value="">選擇範圍</option><option value="Under $100,000">低於 $100,000</option><option value="$100,000 to $1 million">$100,000 至 $1,000,000</option><option value="$1 million to $10 million">$1,000,000 至 $10,000,000</option><option value="Over $10 million">超過 $10,000,000</option></select></div>
+    <div class="iform__f"><label for="vol-msg">您需要什麼？ <span class="req" aria-hidden="true">*</span></label><textarea id="vol-msg" name="message" rows="5" required placeholder="幣別或資產、頻率、時間安排，以及這筆交易的任何特殊需求"></textarea></div>
+    <button class="btn btn--lg" type="submit">送出申請</button>
+    <p class="iform__msg" id="vol-status" data-msg role="status" aria-live="polite"></p>
     <noscript><p class="iform__msg">此表單需要啟用 JavaScript。</p></noscript>
   </form>
     </section>

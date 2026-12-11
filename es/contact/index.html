@@ -34,7 +34,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=d79865a0">
+  <link rel="stylesheet" href="/styles.css?v=89a5ffaa">
   <script type="module" src="/js/main.js?v=fc20e8d4"></script>
   <script type="module" src="/site-config.js"></script>
   <script src="/js/analytics.js?v=7504e329" defer></script>
@@ -85,7 +85,7 @@
           <li><span class="contact__n">02</span><div><h3>Respondemos por correo electrónico</h3><p>Recibirá la respuesta en la dirección que nos indique, con respuestas o algunas preguntas adicionales.</p></div></li>
           <li><span class="contact__n">03</span><div><h3>Estudiamos su caso</h3><p>Lo que podemos ofrecer depende de su país y de la verificación, ya que los servicios se prestan a través de las instituciones financieras reguladas con las que trabajamos.</p></div></li>
         </ol>
-        <div class="contact__note"><svg class="ico" aria-hidden="true"><use href="#i-user"/></svg><p>Already have an account? <a href="https://app.ibanora.com/">Sign in</a> to see your balances and payments.</p></div>
+        <div class="contact__note"><svg class="ico" aria-hidden="true"><use href="#i-user"/></svg><p>¿Ya tiene una cuenta? <a href="https://app.ibanora.com/">Inicie sesión</a> para ver sus saldos y pagos.</p></div>
       </div>
       <form class="iform" data-inquiry method="post" novalidate aria-labelledby="inq-title"
     data-msg-missing="Complete estos campos: {list}." data-msg-and="y" data-msg-email="Esa dirección de correo electrónico no parece completa. Revísela."
@@ -109,6 +109,38 @@
     <div class="iform__f"><label for="inq-msg">Mensaje</label><textarea id="inq-msg" name="message" rows="4"></textarea></div>
     <button class="btn btn--lg" type="submit">Enviar consulta</button>
     <p class="iform__msg" id="inq-status" data-msg role="status" aria-live="polite"></p>
+    <noscript><p class="iform__msg">Este formulario necesita JavaScript.</p></noscript>
+  </form>
+    </section>
+    <section class="section wrap contact" id="high-volume" aria-labelledby="hv-title">
+      <div class="contact__intro">
+        <p class="eyebrow">Operaciones a medida y de alto volumen</p>
+        <h2 class="contact__h2" id="hv-title">Operaciones grandes o especiales</h2>
+        <p class="contact__lede">¿Mueve importes elevados, realiza pagos masivos o necesita algo que nuestros productos estándar no cubren? Cuéntenos sobre la operación y el equipo de Ibanora estudiará qué se puede organizar.</p>
+        <div class="contact__note"><svg class="ico" aria-hidden="true"><use href="#i-briefcase"/></svg><p>Lo que podemos organizar depende de su país, su empresa y la verificación, ya que los servicios se prestan a través de las instituciones financieras reguladas con las que trabajamos.</p></div>
+      </div>
+      <form class="iform" data-inquiry data-lead="high-volume" method="post" novalidate aria-labelledby="vol-title"
+    data-msg-missing="Complete estos campos: {list}." data-msg-and="y" data-msg-email="Esa dirección de correo electrónico no parece completa. Revísela."
+    data-msg-sending="Enviando…" data-msg-ok="Gracias. Su solicitud está en camino y le responderemos por correo electrónico."
+    data-msg-error="No se ha podido enviar. Compruebe su conexión e inténtelo de nuevo."
+    data-msg-offline="Las consultas en línea aún no están conectadas, por lo que este mensaje no se ha enviado. Guarde una copia e inténtelo de nuevo más tarde.">
+    <h2 id="vol-title">Solicitar una operación a medida o de alto volumen</h2>
+    <input type="hidden" name="subject" value="Ibanora custom or high-volume order">
+    <input type="hidden" name="from_name" value="Ibanora website">
+    <input type="checkbox" name="botcheck" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="iform__row">
+      <div class="iform__f"><label for="vol-name">Nombre <span class="req" aria-hidden="true">*</span></label><input id="vol-name" name="name" autocomplete="name" required></div>
+      <div class="iform__f"><label for="vol-email">Correo electrónico <span class="req" aria-hidden="true">*</span></label><input id="vol-email" name="email" type="email" autocomplete="email" required></div>
+    </div>
+    <div class="iform__row">
+      <div class="iform__f"><label for="vol-company">Empresa <span class="req" aria-hidden="true">*</span></label><input id="vol-company" name="company" autocomplete="organization" required></div>
+      <div class="iform__f"><label for="vol-country">País <span class="req" aria-hidden="true">*</span></label><input id="vol-country" name="country" autocomplete="country-name" required></div>
+    </div>
+    <div class="iform__f"><label for="vol-need">Producto <span class="req" aria-hidden="true">*</span></label><select id="vol-need" name="interest" required><option value="">¿Qué le interesa?</option><option value="Personal account">Cuenta personal</option><option value="Business account">Cuenta de empresa</option><option value="Cross-border payments">Pagos internacionales</option><option value="Stablecoin or crypto wallets">Billeteras de stablecoins o cripto</option><option value="On-ramp or off-ramp">On-ramp u off-ramp</option><option value="Accounts for MSBs and institutions">Cuentas para MSB e instituciones</option><option value="Co-branded cards or card issuing">Tarjetas de marca compartida o emisión de tarjetas</option><option value="OTC desk">Mesa OTC</option><option value="Banking as a service">Banca como servicio</option><option value="Partnership">Asociación</option><option value="Other">Otro</option></select></div>
+    <div class="iform__f"><label for="vol-volume">Volumen mensual previsto <span class="req" aria-hidden="true">*</span></label><select id="vol-volume" name="monthly_volume" required><option value="">Elija un rango</option><option value="Under $100,000">Menos de 100.000 $</option><option value="$100,000 to $1 million">De 100.000 $ a 1 millón $</option><option value="$1 million to $10 million">De 1 millón $ a 10 millones $</option><option value="Over $10 million">Más de 10 millones $</option></select></div>
+    <div class="iform__f"><label for="vol-msg">¿Qué necesita? <span class="req" aria-hidden="true">*</span></label><textarea id="vol-msg" name="message" rows="5" required placeholder="Divisas o activos, frecuencia, plazos y cualquier particularidad de su operación"></textarea></div>
+    <button class="btn btn--lg" type="submit">Enviar solicitud</button>
+    <p class="iform__msg" id="vol-status" data-msg role="status" aria-live="polite"></p>
     <noscript><p class="iform__msg">Este formulario necesita JavaScript.</p></noscript>
   </form>
     </section>

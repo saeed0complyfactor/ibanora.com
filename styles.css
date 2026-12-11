@@ -767,6 +767,7 @@ button { font: inherit; color: inherit; }
   [dir="rtl"] .steps::before, [dir="rtl"] .steps::after { left: calc((100% - 80px) / 3 - 22px); right: 22px; }
   [dir="rtl"] .steps::before { transform-origin: right; }
 }
+.contact__h2 { margin-top: 12px; font-size: clamp(2rem, 2.4vw + 1rem, 3rem); }
 
 /* ===== css/blog.css ===== */
 /* ---------- Blog index ---------- */
