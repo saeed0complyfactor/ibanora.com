@@ -534,6 +534,8 @@ button { font: inherit; color: inherit; }
   [dir="rtl"] .h-steps__list::before, [dir="rtl"] .h-steps__list::after { left: auto; right: 22px; }
   [dir="rtl"] .h-steps__list::after { transform-origin: right; }
 }
+/* Hero product video (tools/partials.mjs videoFrame); replaces the dot field and card. */
+.h-hero__band--video { height: auto; padding-inline: var(--gutter); margin-top: clamp(40px, 5vw, 64px); }
 
 /* ===== css/pages.css ===== */
 /* Service pages, contact and 404. Owner: service pages build. Mock states are driven by js/pages.js (.is-off). */
@@ -768,6 +770,25 @@ button { font: inherit; color: inherit; }
   [dir="rtl"] .steps::before { transform-origin: right; }
 }
 .contact__h2 { margin-top: 12px; font-size: clamp(2rem, 2.4vw + 1rem, 3rem); }
+
+/* ---------- Product videos (tools/partials.mjs video, js/video.js) ---------- */
+/* The videos are drawn on the page colour (--bg), so the frame only adds the card edge. */
+.vid .section__head { margin-inline: auto; text-align: center; }
+.vid__frame { position: relative; max-width: 1120px; margin-inline: auto; aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: var(--radius-card); overflow: hidden; background: var(--bg); box-shadow: 0 40px 80px -48px rgba(13, 31, 23, .35); }
+.vid__v { display: block; width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 640px) { .vid__frame { aspect-ratio: 1; } }
+.vid--split { display: grid; gap: clamp(32px, 5vw, 64px); align-items: center; }
+.vid--split .vid__frame { width: 100%; max-width: 560px; aspect-ratio: 1; }
+@media (min-width: 900px) {
+  .vid--split { grid-template-columns: 1fr 1fr; }
+  .vid--split .section__head { margin: 0; text-align: left; }
+}
+.vid__btn { position: absolute; right: 14px; bottom: 14px; display: none; place-items: center; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 50%; background: rgba(13, 31, 23, .72); color: #fff; cursor: pointer; }
+.js .vid__btn { display: grid; }
+.vid__btn .ico { width: 16px; height: 16px; fill: currentColor; }
+.vid__btn .ico:last-child, .vid__btn.is-paused .ico:first-child { display: none; }
+.vid__btn.is-paused .ico:last-child { display: block; }
+.vid__btn:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
 
 /* ===== css/blog.css ===== */
 /* ---------- Blog index ---------- */
